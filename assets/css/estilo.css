@@ -1,0 +1,1436 @@
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Darker+Grotesque:wght@300..900&display=swap');
+
+*{
+    border: 0;
+    padding: 0;
+    margin: 0;
+    text-decoration: none;
+    box-sizing: border-box;
+}
+
+/* Galeria de cores */
+:root{
+    --principal: #54321a;
+    --secundária: #f3ddb5;
+    --neutra: #ffffff;
+    --aberta: #ff751f;
+    --fechada: #66a3ff;
+}
+
+li{
+    font-family: "Darker Grotesque";
+    font-size: 1.1em;
+}
+
+/* PÁGINA INICIAL */
+/* Header */
+header{
+    height: 100px;
+    width: 100%;
+    background-color: var(--principal);
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    padding: 30px;
+    font-family: "Bebas Neue";
+}
+
+
+nav{
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+    align-items: center;
+}
+
+nav a{
+    color: var(--secundária);
+    font-size: 1.4em;
+    font-weight: lighter;
+}
+
+nav a:hover{
+    color: var(--neutra);
+    transform: scale(1.1);
+}
+
+.logo{
+    height: 100px;
+}
+
+.documento{
+    color: var(--secundária);
+    background-color: var(--principal);
+    padding: 12px;
+    border-radius: 7px;
+    border: 2px solid var(--secundária);
+}
+
+.documento:hover{
+    color: var(--neutra);
+    transform: scale(1.1);
+    border: 2px solid var(--neutra);
+}
+
+/* Banner */
+.banner{
+    background-image: url(../img/frente-igreja-banner.JPG);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 500px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    font-family: "Bebas Neue";
+
+    position: relative;
+    overflow: hidden;
+
+}
+
+.banner::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: -30%;
+    width: 25%;
+    height: 100%;
+    background: rgba(255, 240, 210, 0.35);
+    transform: skewX(-15deg);
+    animation: projetor 1.5s ease-out;
+}
+
+.banner h1{
+    color: var(--principal);
+    max-width: 450px;
+    font-weight: 600;
+    letter-spacing: 2px;
+    margin-left: 80px;
+    font-size: 3em;
+}
+
+.banner h2{
+    color: var(--principal);
+    font-weight: 100;
+    margin-left: 80px;
+}
+
+/* Seção história */
+.apresentacao{
+    height: 400px;
+    background-color: var(--principal);
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+}
+
+.apresentacao h3{
+    color: var(--secundária);
+    font-size: 1.4em;
+    font-family: "Bebas Neue";
+}
+
+.apresentacao img{
+    height: 200px;
+}
+
+.apresentacao p{
+    font-family: "Darker Grotesque";
+    font-weight: bold;
+    font-size: 1.2em;
+    color: var(--neutra);
+}
+
+.textos{
+    max-width: 50%;
+    animation: aparecer linear;
+}
+
+.direita a{
+    color: var(--principal);
+    background-color: var(--secundária);
+    padding: 12px;
+    border-radius: 7px;
+    border: 2px solid var(--principal);
+    margin-top: 30px;
+    font-family: "Bebas Neue";
+    text-align: center;
+}
+
+.direita{
+    display: flex;
+    flex-direction: column;
+}
+
+.direita a:hover{
+    color: var(--neutra);
+    transform: scale(1.1);
+    border: 2px solid var(--neutra);
+}
+
+figcaption{
+    font-family: "Darker Grotesque";
+    color: var(--neutra);
+}
+
+/* Seção galeria */
+.galeria{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 500px;
+    background-color: var(--secundária);
+    gap: 30px;
+}
+
+.chamada{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.chamada h3{
+    font-family: "Bebas Neue";
+    color: var(--principal);
+    font-size: 1.6em;
+    font-weight: 400;
+}
+
+.chamada p{
+    font-family: "Darker Grotesque";
+    color: var(--principal);
+    font-size: 1.2em;
+    max-width: 60%;
+}
+
+.imagens{
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+}
+
+.imagens img{
+    height: 200px;
+    width: 200px;
+    border-radius: 30px;
+    border: var(--principal) solid 2px;
+}
+
+.imagens img:hover{
+    color: var(--neutra);
+    transform: scale(1.1);
+    border: 2px solid var(--neutra);
+}
+
+.galeria a{
+    color: var(--principal);
+    padding: 12px;
+    border-radius: 7px;
+    border: 1px solid var(--principal);
+    margin-top: 30px;
+    font-family: "Bebas Neue";
+    text-align: center;
+    font-size: 1.4em;
+    width: 500px;
+}
+
+.galeria a:hover{
+    color: var(--neutra);
+    transform: scale(1.1);
+    border: 2px solid var(--neutra);
+}
+
+/* Footer */
+footer{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    justify-content: center;
+    background-color: var(--principal);
+    height: 100px;
+    gap: 15px;
+}
+
+.contatos{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-around;
+    width: 80%;
+}
+
+.contatos p{
+    color: var(--secundária);
+    font-family: "Darker Grotesque";
+    font-weight: 200;
+}
+
+footer h5{
+    color: var(--secundária);
+    font-family: "Darker Grotesque";
+    font-weight: 400;
+}
+
+/* Animações */
+@keyframes aparecer {
+  from {
+    opacity: 0;
+    transform: translateY(50px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes projetor {
+    from {
+        left: -30%;
+    }
+
+    to {
+        left: 120%;
+    }
+}
+
+/* Responsividade */
+@media (max-width: 1200px){
+
+    .banner h1{
+        margin-left: 60px;
+    }
+
+    .banner h2{
+        margin-left: 60px;
+    }
+
+    .imagens{
+        gap: 15px;
+    }
+
+    .imagens img{
+        height: 180px;
+        width: 180px;
+    }
+
+}
+
+@media (max-width: 992px){
+
+    header{
+        padding: 20px;
+    }
+
+    nav{
+        gap: 15px;
+    }
+
+    nav a{
+        font-size: 1.2em;
+    }
+
+    .banner h1{
+        margin-left: 40px;
+        font-size: 2.7em;
+    }
+
+    .banner h2{
+        margin-left: 40px;
+    }
+
+    .apresentacao{
+        padding: 30px;
+        gap: 20px;
+    }
+
+    .apresentacao img{
+        height: 170px;
+    }
+
+    .textos{
+        max-width: 55%;
+    }
+
+    .apresentacao p{
+        font-size: 1.1em;
+    }
+
+    .imagens{
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .imagens img{
+        height: 160px;
+        width: 160px;
+    }
+
+    .galeria{
+        height: auto;
+        padding: 40px 20px;
+    }
+
+}
+
+@media (max-width: 768px){
+
+    header{
+        height: auto;
+        min-height: 180px;
+        flex-direction: column;
+        justify-content: center;
+        gap: 15px;
+        padding: 15px;
+    }
+
+    .logo{
+        height: 80px;
+    }
+
+    nav{
+        flex-direction: column;
+        gap: 10px;
+        width: 100%;
+    }
+
+    nav a{
+        font-size: 1.2em;
+        text-align: center;
+    }
+
+    .documento{
+        padding: 8px 12px;
+    }
+
+    .banner{
+        height: 400px;
+        align-items: center;
+        text-align: center;
+    }
+
+    .banner h1{
+        margin-left: 0;
+        max-width: 90%;
+        font-size: 2.5em;
+    }
+
+    .banner h2{
+        margin-left: 0;
+        max-width: 90%;
+        font-size: 1.3em;
+    }
+
+    .apresentacao{
+        height: auto;
+        flex-direction: column;
+        padding: 40px 25px;
+        text-align: center;
+    }
+
+    .textos{
+        max-width: 90%;
+    }
+
+    .apresentacao h3{
+        font-size: 1.5em;
+    }
+
+    .apresentacao p{
+        font-size: 1.1em;
+    }
+
+    .direita{
+        align-items: center;
+    }
+
+    .direita img{
+        height: 180px;
+        max-width: 100%;
+    }
+
+    .direita a{
+        margin-top: 20px;
+    }
+
+    .galeria{
+        height: auto;
+        padding: 40px 20px;
+    }
+
+    .chamada p{
+        max-width: 90%;
+    }
+
+    .imagens{
+        flex-direction: column;
+        align-items: center;
+        gap: 15px;
+    }
+
+    .imagens img{
+        height: 180px;
+        width: 180px;
+    }
+
+    .galeria a{
+        width: 90%;
+        margin-top: 15px;
+    }
+
+    footer{
+        height: auto;
+        padding: 25px 15px;
+    }
+
+    .contatos{
+        flex-direction: column;
+        gap: 8px;
+    }
+
+}
+
+@media (max-width: 576px){
+
+    header{
+        min-height: 170px;
+    }
+
+    .logo{
+        height: 70px;
+    }
+
+    nav a{
+        font-size: 1.1em;
+    }
+
+    .banner{
+        height: 350px;
+    }
+
+    .banner h1{
+        font-size: 2.2em;
+    }
+
+    .banner h2{
+        font-size: 1.2em;
+    }
+
+    .apresentacao{
+        padding: 35px 20px;
+    }
+
+    .textos{
+        max-width: 100%;
+    }
+
+    .apresentacao p{
+        font-size: 1em;
+    }
+
+    .apresentacao img{
+        height: 160px;
+    }
+
+    .chamada h3{
+        font-size: 1.4em;
+    }
+
+    .chamada p{
+        font-size: 1.1em;
+        max-width: 100%;
+    }
+
+    .imagens img{
+        height: 170px;
+        width: 170px;
+    }
+
+    .galeria a{
+        width: 100%;
+    }
+
+}
+
+@media (max-width: 400px){
+
+    .banner{
+        height: 320px;
+    }
+
+    .banner h1{
+        font-size: 2em;
+    }
+
+    .banner h2{
+        font-size: 1.1em;
+    }
+
+    .apresentacao h3{
+        font-size: 1.3em;
+    }
+
+    .apresentacao p{
+        font-size: 0.95em;
+    }
+
+    .apresentacao img{
+        height: 140px;
+    }
+
+    .imagens img{
+        height: 150px;
+        width: 150px;
+    }
+
+    .contatos p{
+        font-size: 0.95em;
+    }
+
+}
+
+/* Página História */
+
+.historia-banner{
+    height: 500px;
+    background-image: url(../img/solenidades02.jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    gap: 15px;
+    font-family: "Bebas Neue";
+    position: relative;
+    overflow: hidden;
+}
+
+.historia-banner::after{
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(84, 50, 26, 0.55);
+}
+
+.historia-banner h1{
+    color: var(--secundária);
+    font-size: 3em;
+    font-weight: 500;
+    position: relative;
+    z-index: 1;
+}
+
+.historia-banner p{
+    color: var(--neutra);
+    font-family: "Darker Grotesque";
+    font-size: 1.3em;
+    position: relative;
+    z-index: 1;
+}
+
+
+/* História até 2019 */
+
+.historia{
+    background-color: var(--secundária);
+    padding: 70px 0;
+}
+
+.historia-conteudo{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 50px;
+}
+
+.historia-item{
+    width: 800px;
+    max-width: 80%;
+}
+
+.historia-item h2{
+    color: var(--principal);
+    font-family: "Bebas Neue";
+    font-size: 2em;
+    font-weight: 400;
+    margin-bottom: 15px;
+}
+
+.historia-item p{
+    color: var(--principal);
+    font-family: "Darker Grotesque";
+    font-size: 1.2em;
+    font-weight: 500;
+    margin-bottom: 15px;
+    line-height: 1.3;
+}
+
+.historia-imagem{
+    width: 800px;
+    max-width: 80%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.historia-imagem img{
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 20px;
+    border: 2px solid var(--principal);
+}
+
+.historia-imagem figcaption{
+    color: var(--principal);
+    margin-top: 8px;
+}
+
+
+/* Nova etapa */
+
+.historia-atual{
+    background-color: var(--principal);
+    min-height: 650px;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 60px;
+    padding: 70px;
+}
+
+.historia-atual-imagem{
+    width: 400px;
+}
+
+.historia-atual-imagem img{
+    width: 100%;
+    border-radius: 20px;
+    border: 2px solid var(--secundária);
+}
+
+.historia-atual-texto{
+    width: 600px;
+    max-width: 50%;
+}
+
+.historia-atual-texto h2{
+    color: var(--secundária);
+    font-family: "Bebas Neue";
+    font-size: 2.5em;
+    font-weight: 400;
+    margin-bottom: 20px;
+}
+
+.historia-atual-texto p{
+    color: var(--neutra);
+    font-family: "Darker Grotesque";
+    font-size: 1.2em;
+    font-weight: 500;
+    margin-bottom: 15px;
+    line-height: 1.3;
+}
+
+.historia-atual h3{
+    width: 100%;
+    color: var(--secundária);
+    font-family: "Bebas Neue";
+    font-size: 2.2em;
+    font-weight: 400;
+    text-align: center;
+    margin-top: 20px;
+}
+
+/* Responsividade - Página História */
+@media (max-width: 1200px){
+
+    .historia-item{
+        width: 750px;
+    }
+
+    .historia-imagem{
+        width: 750px;
+    }
+
+    .historia-atual{
+        gap: 40px;
+        padding: 60px;
+    }
+
+    .historia-atual-imagem{
+        width: 350px;
+    }
+
+    .historia-atual-texto{
+        width: 550px;
+    }
+
+}
+
+@media (max-width: 992px){
+
+    .historia{
+        padding: 60px 20px;
+    }
+
+    .historia-item{
+        width: 700px;
+        max-width: 90%;
+    }
+
+    .historia-imagem{
+        width: 700px;
+        max-width: 90%;
+    }
+
+    .historia-imagem img{
+        height: 280px;
+    }
+
+    .historia-atual{
+        padding: 50px 30px;
+        gap: 30px;
+    }
+
+    .historia-atual-imagem{
+        width: 320px;
+    }
+
+    .historia-atual-texto{
+        width: 500px;
+        max-width: 55%;
+    }
+
+}
+
+@media (max-width: 768px){
+
+    .historia-banner{
+        height: 350px;
+        padding: 20px;
+    }
+
+    .historia-banner h1{
+        font-size: 2.5em;
+    }
+
+    .historia-banner p{
+        font-size: 1.2em;
+        max-width: 90%;
+    }
+
+    .historia{
+        padding: 45px 20px;
+    }
+
+    .historia-conteudo{
+        gap: 40px;
+    }
+
+    .historia-item{
+        width: 100%;
+        max-width: 90%;
+    }
+
+    .historia-item h2{
+        font-size: 1.8em;
+    }
+
+    .historia-item p{
+        font-size: 1.1em;
+    }
+
+    .historia-imagem{
+        width: 100%;
+        max-width: 90%;
+    }
+
+    .historia-imagem img{
+        height: 220px;
+    }
+
+    .historia-atual{
+        min-height: auto;
+        flex-direction: column;
+        padding: 45px 20px;
+        gap: 30px;
+        text-align: center;
+    }
+
+    .historia-atual-imagem{
+        width: 80%;
+    }
+
+    .historia-atual-texto{
+        width: 100%;
+        max-width: 90%;
+    }
+
+    .historia-atual-texto h2{
+        font-size: 2.2em;
+    }
+
+    .historia-atual-texto p{
+        font-size: 1.1em;
+    }
+
+}
+
+@media (max-width: 576px){
+
+    .historia-banner{
+        height: 320px;
+    }
+
+    .historia-banner h1{
+        font-size: 2.2em;
+    }
+
+    .historia-banner p{
+        font-size: 1.1em;
+    }
+
+    .historia{
+        padding: 40px 15px;
+    }
+
+    .historia-conteudo{
+        gap: 35px;
+    }
+
+    .historia-item{
+        max-width: 100%;
+    }
+
+    .historia-item h2{
+        font-size: 1.6em;
+    }
+
+    .historia-item p{
+        font-size: 1em;
+    }
+
+    .historia-imagem{
+        max-width: 100%;
+    }
+
+    .historia-imagem img{
+        height: 190px;
+    }
+
+    .historia-atual{
+        padding: 40px 15px;
+    }
+
+    .historia-atual-imagem{
+        width: 90%;
+    }
+
+    .historia-atual-texto{
+        max-width: 100%;
+    }
+
+    .historia-atual-texto h2{
+        font-size: 2em;
+    }
+
+    .historia-atual-texto p{
+        font-size: 1em;
+    }
+
+}
+
+@media (max-width: 400px){
+
+    .historia-banner{
+        height: 300px;
+    }
+
+    .historia-banner h1{
+        font-size: 2em;
+    }
+
+    .historia-banner p{
+        font-size: 1em;
+    }
+
+    .historia-item h2{
+        font-size: 1.5em;
+    }
+
+    .historia-item p{
+        font-size: 0.95em;
+    }
+
+    .historia-imagem img{
+        height: 170px;
+    }
+
+    .historia-atual-texto h2{
+        font-size: 1.8em;
+    }
+
+    .historia-atual-texto p{
+        font-size: 0.95em;
+    }
+}
+
+/* Página Galeria */
+
+.galeria-banner{
+    height: 300px;
+    background-color: var(--secundária);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    gap: 15px;
+    font-family: "Bebas Neue";
+}
+
+.galeria-banner h1{
+    color: var(--principal);
+    font-size: 3em;
+    font-weight: 500;
+}
+
+.galeria-banner p{
+    color: var(--principal);
+    font-family: "Darker Grotesque";
+    font-size: 1.3em;
+}
+
+
+/* Seções da galeria */
+
+.galeria-secao{
+    background-color: var(--secundária);
+    min-height: 400px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 60px 20px;
+    gap: 30px;
+}
+
+.galeria-escura{
+    background-color: var(--principal);
+}
+
+.galeria-branca{
+    background-color: var(--neutra);
+}
+
+
+/* Títulos */
+
+.galeria-titulo{
+    width: 800px;
+    max-width: 90%;
+    text-align: center;
+}
+
+.galeria-titulo h2{
+    color: var(--principal);
+    font-family: "Bebas Neue";
+    font-size: 2.2em;
+    font-weight: 400;
+}
+
+.galeria-escura .galeria-titulo h2{
+    color: var(--secundária);
+}
+
+
+/* Imagens */
+
+.galeria-imagens{
+    width: 800px;
+    max-width: 90%;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    justify-content: center;
+}
+
+.galeria-imagens div{
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+    justify-content: center;
+}
+
+.galeria-imagens img{
+    width: 185px;
+    height: 185px;
+    object-fit: cover;
+    border-radius: 20px;
+    border: 2px solid var(--principal);
+}
+
+.galeria-imagens img:hover{
+    transform: scale(1.05);
+    border: 2px solid var(--aberta);
+}
+
+.galeria-escura .galeria-imagens img{
+    border: 2px solid var(--secundária);
+}
+
+
+/* Fotos escondidas */
+
+.galeria-imagens .fotos-escondidas{
+    display: none;
+}
+
+
+/* Botão */
+
+.botao-galeria{
+    color: var(--secundária);
+    background-color: var(--principal);
+    padding: 12px 30px;
+    border-radius: 7px;
+    border: 2px solid var(--principal);
+    font-family: "Bebas Neue";
+    font-size: 1.2em;
+}
+
+.botao-galeria:hover{
+    color: var(--principal);
+    background-color: var(--neutra);
+    transform: scale(1.05);
+}
+
+.galeria-escura .botao-galeria{
+    color: var(--principal);
+    background-color: var(--secundária);
+    border: 2px solid var(--secundária);
+}
+
+.galeria-escura .botao-galeria:hover{
+    color: var(--secundária);
+    background-color: var(--neutra);
+}
+
+/* Imagem ampliada */
+
+.imagem-aberta{
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(84, 50, 26, 0.8);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 30px;
+    z-index: 10;
+}
+
+.imagem-aberta img{
+    max-width: 80%;
+    max-height: 85%;
+    border-radius: 20px;
+    border: 2px solid var(--secundária);
+}
+
+
+/* Botões das imagens ampliadas */
+
+.botao-imagem{
+    position: absolute;
+    background-color: var(--secundária);
+    color: var(--principal);
+    border: 2px solid var(--secundária);
+    border-radius: 50%;
+    width: 50px;
+    height: 50px;
+    font-size: 2em;
+    font-family: "Bebas Neue";
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.botao-imagem:hover{
+    background-color: var(--neutra);
+    transform: scale(1.1);
+}
+
+.botao-esquerda{
+    left: 30px;
+}
+
+.botao-direita{
+    right: 30px;
+}
+
+
+/* Botão para fechar */
+
+.fechar-imagem{
+    position: absolute;
+    top: 20px;
+    right: 30px;
+    background-color: var(--secundária);
+    color: var(--principal);
+    border: 2px solid var(--secundária);
+    border-radius: 50%;
+    width: 40px;
+    height: 40px;
+    font-size: 1.5em;
+    font-family: "Bebas Neue";
+}
+
+.fechar-imagem:hover{
+    background-color: var(--neutra);
+    transform: scale(1.1);
+}
+
+/* Responsividade - Galeria */
+
+
+/* Telas grandes */
+
+@media (max-width: 1200px){
+
+    .galeria-imagens{
+        width: 750px;
+    }
+
+    .galeria-imagens img{
+        width: 170px;
+        height: 170px;
+    }
+
+}
+
+
+/* Tablets e telas médias */
+
+@media (max-width: 992px){
+
+    .galeria-banner{
+        height: 280px;
+        padding: 20px;
+    }
+
+    .galeria-banner h1{
+        font-size: 2.7em;
+    }
+
+    .galeria-banner p{
+        font-size: 1.2em;
+    }
+
+    .galeria-secao{
+        padding: 50px 20px;
+        gap: 25px;
+    }
+
+    .galeria-titulo{
+        width: 700px;
+    }
+
+    .galeria-imagens{
+        width: 700px;
+    }
+
+    .galeria-imagens div{
+        flex-wrap: wrap;
+    }
+
+    .galeria-imagens img{
+        width: 160px;
+        height: 160px;
+    }
+
+}
+
+
+/* Celulares */
+
+@media (max-width: 768px){
+
+    .galeria-banner{
+        height: 300px;
+        padding: 20px;
+    }
+
+    .galeria-banner h1{
+        font-size: 2.4em;
+    }
+
+    .galeria-banner p{
+        font-size: 1.1em;
+        max-width: 90%;
+    }
+
+    .galeria-secao{
+        min-height: auto;
+        padding: 45px 15px;
+        gap: 25px;
+    }
+
+    .galeria-titulo{
+        width: 100%;
+        max-width: 100%;
+    }
+
+    .galeria-titulo h2{
+        font-size: 2em;
+    }
+
+    .galeria-imagens{
+        width: 100%;
+        max-width: 100%;
+    }
+
+    .galeria-imagens div{
+        display: flex;
+        flex-direction: row;
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .galeria-imagens img{
+        width: 170px;
+        height: 170px;
+    }
+
+    .botao-galeria{
+        font-size: 1.1em;
+        padding: 12px 25px;
+    }
+
+    .imagem-aberta{
+        padding: 20px;
+    }
+
+    .imagem-aberta img{
+        max-width: 95%;
+        max-height: 80%;
+    }
+
+}
+
+
+/* Celulares menores */
+
+@media (max-width: 576px){
+
+    .galeria-banner{
+        height: 280px;
+    }
+
+    .galeria-banner h1{
+        font-size: 2.1em;
+    }
+
+    .galeria-banner p{
+        font-size: 1em;
+    }
+
+    .galeria-secao{
+        padding: 40px 15px;
+    }
+
+    .galeria-titulo h2{
+        font-size: 1.8em;
+    }
+
+    .galeria-imagens div{
+        gap: 12px;
+    }
+
+    .galeria-imagens img{
+        width: 150px;
+        height: 150px;
+    }
+
+    .botao-galeria{
+        font-size: 1em;
+        padding: 11px 22px;
+    }
+
+    .imagem-aberta{
+        padding: 15px;
+    }
+
+    .imagem-aberta img{
+        max-width: 95%;
+        max-height: 75%;
+    }
+
+}
+
+
+/* Celulares muito pequenos */
+
+@media (max-width: 400px){
+
+    .galeria-banner{
+        height: 260px;
+    }
+
+    .galeria-banner h1{
+        font-size: 1.9em;
+    }
+
+    .galeria-banner p{
+        font-size: 0.95em;
+    }
+
+    .galeria-secao{
+        padding: 35px 10px;
+    }
+
+    .galeria-titulo h2{
+        font-size: 1.6em;
+    }
+
+    .galeria-imagens div{
+        gap: 10px;
+    }
+
+    .galeria-imagens img{
+        width: 135px;
+        height: 135px;
+    }
+
+    .botao-galeria{
+        font-size: 0.95em;
+        padding: 10px 20px;
+    }
+
+    .imagem-aberta{
+        padding: 10px;
+    }
+
+    .imagem-aberta img{
+        max-width: 95%;
+        max-height: 70%;
+    }
+
+}

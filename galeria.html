@@ -1,0 +1,110 @@
+<html lang="pt-br" dir="ltr">
+
+<head>
+
+    <title>Galeria | Paróquia SBSC</title>
+
+    <meta charset="utf-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" href="assets/css/estilo.css">
+
+    <link rel="icon" type="image/png" href="assets/img/logo.png">
+
+</head>
+
+<body>
+    <header>
+        <a href="index.html">
+            <img src="assets/img/logo.png"
+                alt="Logo da paróquia com São Benedito e São Cristóvão em comemoração aos 35 anos" class="logo">
+        </a>
+        <nav>
+            <a href="historia.html">HISTÓRIA</a>
+            <a href="galeria.html">GALERIA</a>
+            <a href="#contatos" class="documento">CONTATOS</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="galeria-banner">
+
+            <h1>MEMÓRIAS DA NOSSA COMUNIDADE</h1>
+
+            <p>
+                Registros que preservam momentos, pessoas e histórias.
+            </p>
+
+        </section>
+        <section class="galeria-secao">
+
+            <div class="galeria-titulo">
+                <h2>COMUNIDADES</h2>
+            </div>
+
+            <div class="galeria-imagens" id="comunidades"></div>
+
+            <button class="botao-galeria" onclick="mostrarFotos('comunidades', this)">
+                VER TUDO
+            </button>
+
+        </section>
+
+
+        <section class="galeria-secao galeria-escura">
+
+            <div class="galeria-titulo">
+                <h2>MATRIZ</h2>
+            </div>
+
+            <div class="galeria-imagens" id="matriz"></div>
+
+            <button class="botao-galeria" onclick="mostrarFotos('matriz', this)">
+                VER TUDO
+            </button>
+
+        </section>
+
+
+        <section class="galeria-secao galeria-branca">
+
+            <div class="galeria-titulo">
+                <h2>SACRAMENTOS</h2>
+            </div>
+
+            <div class="galeria-imagens" id="sacramentos"></div>
+
+            <button class="botao-galeria" onclick="mostrarFotos('sacramentos', this)">
+                VER TUDO
+            </button>
+
+        </section>
+
+
+        <section class="galeria-secao">
+
+            <div class="galeria-titulo">
+                <h2>SOLENIDADES</h2>
+            </div>
+
+            <div class="galeria-imagens" id="solenidades"></div>
+
+            <button class="botao-galeria" onclick="mostrarFotos('solenidades', this)">
+                VER TUDO
+            </button>
+
+        </section>
+    </main>
+    <footer id="contatos">
+        <h5>CONTATOS</h5>
+        <div class="contatos">
+            <p>@paroquiasbscbirigui</p>
+            <p>paroquiasbsc@gmail.com</p>
+            <p>(18) 98804-0838</p>
+        </div>
+    </footer>
+    <script src="assets/js/galeria.js"></script>
+</body>
+
+</html>

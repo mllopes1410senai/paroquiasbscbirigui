@@ -1,5 +1,6 @@
 @import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Darker+Grotesque:wght@300..900&display=swap');
 
+
 *{
     border: 0;
     padding: 0;
@@ -75,7 +76,7 @@ nav a:hover{
 
 /* Banner */
 .banner{
-    background-image: url(../img/frente-igreja-banner.JPG);
+    background-image: url(../img/banner-novo.png);
     background-position: center;
     background-repeat: no-repeat;
     background-size: cover;
@@ -103,7 +104,7 @@ nav a:hover{
 }
 
 .banner h1{
-    color: var(--principal);
+    color: var(--secundária);
     max-width: 450px;
     font-weight: 600;
     letter-spacing: 2px;
@@ -112,7 +113,7 @@ nav a:hover{
 }
 
 .banner h2{
-    color: var(--principal);
+    color: var(--neutra);
     font-weight: 100;
     margin-left: 80px;
 }
@@ -597,8 +598,10 @@ footer h5{
 
 }
 
+
 /* Página História */
 
+/* Banner */
 .historia-banner{
     height: 500px;
     background-image: url(../img/solenidades02.jpg);
@@ -642,24 +645,94 @@ footer h5{
     z-index: 1;
 }
 
-
-/* História até 2019 */
-
-.historia{
-    background-color: var(--secundária);
-    padding: 70px 0;
-}
-
-.historia-conteudo{
+/* Apresentação do conteúdo histórico */
+.historia-introducao{
+    background-color: var(--neutra);
+    padding: 65px 20px 55px;
     display: flex;
     flex-direction: column;
     align-items: center;
-    gap: 50px;
+    text-align: center;
+    gap: 12px;
+}
+
+.historia-sobretitulo,
+.historia-encerramento > p{
+    color: #9a7047;
+    font-family: "Bebas Neue";
+    font-size: 1.1em;
+    letter-spacing: 3px;
+}
+
+.historia-introducao h2{
+    color: var(--principal);
+    font-family: "Bebas Neue";
+    font-size: 2.5em;
+    font-weight: 400;
+}
+
+.historia-introducao > p:last-child{
+    max-width: 750px;
+    color: var(--principal);
+    font-family: "Darker Grotesque";
+    font-size: 1.25em;
+    line-height: 1.5;
+}
+
+/* Linha do tempo */
+.historia{
+    background-color: var(--secundária);
+    padding: 70px 20px;
+}
+
+.historia-conteudo{
+    width: 900px;
+    max-width: 100%;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 28px;
+    position: relative;
+}
+
+.historia-conteudo::before{
+    content: "";
+    position: absolute;
+    top: 12px;
+    bottom: 12px;
+    left: 13px;
+    width: 2px;
+    background-color: rgba(84, 50, 26, 0.3);
 }
 
 .historia-item{
-    width: 800px;
-    max-width: 80%;
+    width: 100%;
+    background-color: var(--neutra);
+    padding: 30px 35px 32px 48px;
+    border-radius: 5px;
+    border-left: 4px solid var(--principal);
+    position: relative;
+}
+
+.historia-item::before{
+    content: "";
+    position: absolute;
+    top: 36px;
+    left: -43px;
+    width: 14px;
+    height: 14px;
+    background-color: var(--principal);
+    border: 4px solid var(--secundária);
+    border-radius: 50%;
+}
+
+.historia-data{
+    display: inline-block;
+    color: #9a7047;
+    font-family: "Bebas Neue";
+    font-size: 1.1em;
+    letter-spacing: 1.5px;
+    margin-bottom: 8px;
 }
 
 .historia-item h2{
@@ -667,156 +740,158 @@ footer h5{
     font-family: "Bebas Neue";
     font-size: 2em;
     font-weight: 400;
-    margin-bottom: 15px;
+    margin-bottom: 14px;
 }
 
 .historia-item p{
-    color: var(--principal);
+    color: #49301f;
     font-family: "Darker Grotesque";
     font-size: 1.2em;
     font-weight: 500;
-    margin-bottom: 15px;
-    line-height: 1.3;
+    margin-bottom: 13px;
+    line-height: 1.5;
 }
 
-.historia-imagem{
-    width: 800px;
-    max-width: 80%;
+.historia-item p:last-child{
+    margin-bottom: 0;
+}
+
+.historia-item strong{
+    color: var(--principal);
+    font-weight: 800;
+}
+
+/* Fotografias da inauguração */
+.historia-fotos{
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px;
+    margin-top: 25px;
+}
+
+.historia-fotos figure{
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+}
+
+.historia-fotos img{
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    border: 2px solid var(--secundária);
+    border-radius: 4px;
+}
+
+.historia-fotos figcaption{
+    color: #76563a;
+    font-family: "Darker Grotesque";
+    font-size: 1em;
+    text-align: center;
+}
+
+/* Listas das comunidades, pastorais e movimentos */
+.historia-comunidades,
+.historia-listas{
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+    margin: 20px 0;
+}
+
+.historia-listas{
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.historia-comunidades > div,
+.historia-listas > div{
+    background-color: #f8f0e3;
+    padding: 18px 20px;
+    border-radius: 4px;
+}
+
+.historia-comunidades h3,
+.historia-listas h3,
+.historia-comunidade-destaque h3{
+    color: var(--principal);
+    font-family: "Bebas Neue";
+    font-size: 1.4em;
+    font-weight: 400;
+    margin-bottom: 8px;
+}
+
+.historia-item ul{
+    padding-left: 20px;
+    color: #49301f;
+}
+
+.historia-item li{
+    font-family: "Darker Grotesque";
+    font-size: 1.1em;
+    line-height: 1.4;
+    margin-bottom: 4px;
+}
+
+.historia-nota{
+    color: #76563a !important;
+    font-size: 1em !important;
+    font-style: italic;
+    border-top: 1px solid #e4d4bd;
+    padding-top: 12px;
+}
+
+.historia-comunidade-destaque{
+    padding: 16px 20px;
+    margin-top: 14px;
+    background-color: #f8f0e3;
+    border-left: 3px solid #b58b5b;
+}
+
+.historia-comunidade-destaque p{
+    margin-bottom: 0;
+}
+
+.historia-final{
+    border-left-color: #9a7047;
+}
+
+/* Encerramento */
+.historia-encerramento{
+    background-color: var(--principal);
+    padding: 65px 20px;
     display: flex;
     flex-direction: column;
     align-items: center;
+    text-align: center;
+    gap: 12px;
 }
 
-.historia-imagem img{
-    width: 100%;
-    height: 300px;
-    object-fit: cover;
-    border-radius: 20px;
-    border: 2px solid var(--principal);
-}
-
-.historia-imagem figcaption{
-    color: var(--principal);
-    margin-top: 8px;
-}
-
-
-/* Nova etapa */
-
-.historia-atual{
-    background-color: var(--principal);
-    min-height: 650px;
-    display: flex;
-    flex-direction: row;
-    flex-wrap: wrap;
-    justify-content: center;
-    align-items: center;
-    gap: 60px;
-    padding: 70px;
-}
-
-.historia-atual-imagem{
-    width: 400px;
-}
-
-.historia-atual-imagem img{
-    width: 100%;
-    border-radius: 20px;
-    border: 2px solid var(--secundária);
-}
-
-.historia-atual-texto{
-    width: 600px;
-    max-width: 50%;
-}
-
-.historia-atual-texto h2{
+.historia-encerramento > p{
     color: var(--secundária);
-    font-family: "Bebas Neue";
-    font-size: 2.5em;
-    font-weight: 400;
-    margin-bottom: 20px;
 }
 
-.historia-atual-texto p{
+.historia-encerramento h2{
+    max-width: 800px;
     color: var(--neutra);
-    font-family: "Darker Grotesque";
-    font-size: 1.2em;
-    font-weight: 500;
-    margin-bottom: 15px;
-    line-height: 1.3;
-}
-
-.historia-atual h3{
-    width: 100%;
-    color: var(--secundária);
     font-family: "Bebas Neue";
     font-size: 2.2em;
     font-weight: 400;
-    text-align: center;
-    margin-top: 20px;
 }
 
 /* Responsividade - Página História */
-@media (max-width: 1200px){
-
-    .historia-item{
-        width: 750px;
-    }
-
-    .historia-imagem{
-        width: 750px;
-    }
-
-    .historia-atual{
-        gap: 40px;
-        padding: 60px;
-    }
-
-    .historia-atual-imagem{
-        width: 350px;
-    }
-
-    .historia-atual-texto{
-        width: 550px;
-    }
-
-}
-
 @media (max-width: 992px){
 
     .historia{
-        padding: 60px 20px;
+        padding: 55px 25px;
     }
 
     .historia-item{
-        width: 700px;
-        max-width: 90%;
+        padding: 28px 28px 30px 40px;
     }
 
-    .historia-imagem{
-        width: 700px;
-        max-width: 90%;
+    .historia-fotos img{
+        height: 220px;
     }
-
-    .historia-imagem img{
-        height: 280px;
-    }
-
-    .historia-atual{
-        padding: 50px 30px;
-        gap: 30px;
-    }
-
-    .historia-atual-imagem{
-        width: 320px;
-    }
-
-    .historia-atual-texto{
-        width: 500px;
-        max-width: 55%;
-    }
-
 }
 
 @media (max-width: 768px){
@@ -835,17 +910,33 @@ footer h5{
         max-width: 90%;
     }
 
+    .historia-introducao{
+        padding: 50px 20px 40px;
+    }
+
+    .historia-introducao h2{
+        font-size: 2.2em;
+    }
+
+    .historia-introducao > p:last-child{
+        font-size: 1.15em;
+    }
+
     .historia{
         padding: 45px 20px;
     }
 
     .historia-conteudo{
-        gap: 40px;
+        gap: 22px;
+        margin-left: 10px;
     }
 
     .historia-item{
-        width: 100%;
-        max-width: 90%;
+        padding: 25px 22px 27px 30px;
+    }
+
+    .historia-item::before{
+        left: -33px;
     }
 
     .historia-item h2{
@@ -856,40 +947,17 @@ footer h5{
         font-size: 1.1em;
     }
 
-    .historia-imagem{
-        width: 100%;
-        max-width: 90%;
+    .historia-fotos img{
+        height: 200px;
     }
 
-    .historia-imagem img{
-        height: 220px;
+    .historia-encerramento{
+        padding: 50px 20px;
     }
 
-    .historia-atual{
-        min-height: auto;
-        flex-direction: column;
-        padding: 45px 20px;
-        gap: 30px;
-        text-align: center;
+    .historia-encerramento h2{
+        font-size: 2em;
     }
-
-    .historia-atual-imagem{
-        width: 80%;
-    }
-
-    .historia-atual-texto{
-        width: 100%;
-        max-width: 90%;
-    }
-
-    .historia-atual-texto h2{
-        font-size: 2.2em;
-    }
-
-    .historia-atual-texto p{
-        font-size: 1.1em;
-    }
-
 }
 
 @media (max-width: 576px){
@@ -906,16 +974,45 @@ footer h5{
         font-size: 1.1em;
     }
 
+    .historia-introducao{
+        padding: 40px 18px 35px;
+    }
+
+    .historia-introducao h2{
+        font-size: 1.9em;
+    }
+
+    .historia-introducao > p:last-child{
+        font-size: 1.05em;
+    }
+
     .historia{
-        padding: 40px 15px;
+        padding: 35px 15px;
     }
 
     .historia-conteudo{
-        gap: 35px;
+        margin-left: 8px;
+        gap: 18px;
+    }
+
+    .historia-conteudo::before{
+        left: 8px;
     }
 
     .historia-item{
-        max-width: 100%;
+        padding: 22px 17px 24px 22px;
+        border-left-width: 3px;
+    }
+
+    .historia-item::before{
+        top: 30px;
+        left: -27px;
+        width: 11px;
+        height: 11px;
+    }
+
+    .historia-data{
+        font-size: 1em;
     }
 
     .historia-item h2{
@@ -924,36 +1021,44 @@ footer h5{
 
     .historia-item p{
         font-size: 1em;
+        line-height: 1.45;
     }
 
-    .historia-imagem{
-        max-width: 100%;
+    .historia-fotos{
+        grid-template-columns: 1fr;
+        gap: 15px;
     }
 
-    .historia-imagem img{
-        height: 190px;
+    .historia-fotos img{
+        height: 230px;
     }
 
-    .historia-atual{
-        padding: 40px 15px;
+    .historia-comunidades,
+    .historia-listas{
+        grid-template-columns: 1fr;
+        gap: 12px;
     }
 
-    .historia-atual-imagem{
-        width: 90%;
+    .historia-comunidades > div,
+    .historia-listas > div{
+        padding: 15px;
     }
 
-    .historia-atual-texto{
-        max-width: 100%;
-    }
-
-    .historia-atual-texto h2{
-        font-size: 2em;
-    }
-
-    .historia-atual-texto p{
+    .historia-item li{
         font-size: 1em;
     }
 
+    .historia-comunidade-destaque{
+        padding: 14px;
+    }
+
+    .historia-encerramento{
+        padding: 40px 18px;
+    }
+
+    .historia-encerramento h2{
+        font-size: 1.7em;
+    }
 }
 
 @media (max-width: 400px){
@@ -970,26 +1075,23 @@ footer h5{
         font-size: 1em;
     }
 
+    .historia-introducao h2{
+        font-size: 1.7em;
+    }
+
     .historia-item h2{
         font-size: 1.5em;
     }
 
-    .historia-item p{
-        font-size: 0.95em;
+    .historia-fotos img{
+        height: 190px;
     }
 
-    .historia-imagem img{
-        height: 170px;
-    }
-
-    .historia-atual-texto h2{
-        font-size: 1.8em;
-    }
-
-    .historia-atual-texto p{
-        font-size: 0.95em;
+    .historia-encerramento h2{
+        font-size: 1.5em;
     }
 }
+
 
 /* Página Galeria */
 

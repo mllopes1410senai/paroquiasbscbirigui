@@ -113,7 +113,10 @@ var matriz = [
     "matriz48.JPG",
     "matriz49.JPG",
     "matriz50.JPG",
-    "matriz51.JPG"
+    "matriz51.JPG",
+    "matriz52.jpg",
+    "matriz53.jpg",
+    "matriz54.jpg"
 ]
 
 
@@ -161,11 +164,15 @@ var solenidades = [
     "solenidades18.jpg",
     "solenidades19.jpg",
     "solenidades20.jpg",
-    "solenidades21.jpg"
+    "solenidades21.jpg",
+    "solenidades22.jpg",
+    "solenidades23.jpg"
 ]
 
 
 function criarGaleria(lista, nome){
+
+    lista = lista.slice().reverse()
 
     var galeria = document.querySelector("#" + nome)
 

@@ -167,8 +167,7 @@ var solenidades = [
     "solenidades20.jpg",
     "solenidades21.jpg",
     "solenidades22.jpg",
-    "solenidades23.jpg"
-=======
+    "solenidades23.jpg",
     "solenidades12.JPG",
     "solenidades13.JPG",
     "solenidades14.JPG",
@@ -179,7 +178,6 @@ var solenidades = [
     "solenidades19.JPG",
     "solenidades20.JPG",
     "solenidades21.jpg"
->>>>>>> e9e5de949426114e8cf2d7ebc42495952ffa645a
 ]
 
 
